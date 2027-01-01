@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 #
 # Don't call this script. It is used internally by the Meson
 # build system. Thank you for your cooperation.
